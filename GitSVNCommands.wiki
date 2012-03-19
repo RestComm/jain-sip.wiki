@@ -18,4 +18,8 @@ git-svn rebase
 
 git-svn dcommit
 
-Good article http://blog.emmanuelbernard.com/2010/05/git-how-my-life-has-improved-since-last-month-when-i-used-svn/
+Good articles
+
+http://code.google.com/p/support/wiki/ExportingToGit
+
+http://blog.emmanuelbernard.com/2010/05/git-how-my-life-has-improved-since-last-month-when-i-used-svn/

@@ -21,5 +21,7 @@ git-svn dcommit
 Good articles
 
 http://code.google.com/p/support/wiki/ExportingToGit
+
 http://viget.com/extend/effectively-using-git-with-subversion
+
 http://blog.emmanuelbernard.com/2010/05/git-how-my-life-has-improved-since-last-month-when-i-used-svn/

@@ -1,22 +1,79 @@
 #labels git,svn
 Just a reminder on commands used to create the repo and keeping it in sync :
 
-
+{{{
 git svn clone -s https://svn.java.net/svn/jsip~svn jain-sip
 cd jain-sip/
 git remote add origin https://code.google.com/p/jain-sip/
 git svn rebase
 git status
 git push origin master
+}}}
 
 #Updating from and committing back to Subversion
 #Before committing back to Subversion, you will want to update to apply any new changes in the repository to your local Git repo.
 
+{{{
 git-svn rebase
+}}}
 
 #This will download all new changesets from Subversion, apply them to the last checkout from Subversion, and then re-apply your local changes on top of that. When you’re ready to commit back to Subversion, execute
 
+{{{
 git-svn dcommit
+}}}
+
+this jain-sip git repo as a branch called trunk on which all the work is done. 
+
+To work on it do a 
+
+{{{
+git checkout trunk
+}}}
+
+Modify the files to fix an issue or work on a feature, when ready do 
+
+{{{
+git commit -a (and potentially git add <files>) (can be done through egit)
+}}}
+
+then do a 
+
+{{{
+git rebase trunk 
+}}}
+
+if a warning on stashing do 
+
+{{{
+git stash
+}}}
+
+Then 
+
+{{{
+git svn rebase trunk
+}}}
+
+Then 
+
+{{{
+git svn dcommit trunk
+}}}
+
+Then merge the changes back to master here
+
+{{{
+git checkout master
+}}}
+
+{{{
+git merge trunk
+}}}
+
+{{{
+git push origin master 
+}}}
 
 Good articles
 

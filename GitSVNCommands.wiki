@@ -31,31 +31,32 @@ To work on it do a
 git checkout trunk
 }}}
 
-Modify the files to fix an issue or work on a feature, when ready do 
+Modify the files to fix an issue or work on a feature, when ready do
 
 {{{
 git commit -a (and potentially git add <files>) (can be done through egit)
 }}}
 
-then do a 
+
+to commit the files (it is recommended to do interim commits in git as you work on a long feature) then do a 
 
 {{{
 git rebase trunk 
 }}}
 
-if a warning on stashing do 
+to get all the changes from trunk and make sure things are up to date, if there is a warning on stashing do 
 
 {{{
 git stash
 }}}
 
-Then 
+Then make sure everything is updated and in sync with SVN repo as well
 
 {{{
 git svn rebase trunk
 }}}
 
-Then 
+Then commit your changes back to the SVN repo
 
 {{{
 git svn dcommit trunk
@@ -63,18 +64,33 @@ git svn dcommit trunk
 
 Then merge the changes back to master here
 
+checkout the master branch
+
 {{{
 git checkout master
 }}}
 
+Merge the changes back from trunk to the current master branch
 {{{
 git merge trunk
 }}}
 
+Push changes to the repo
 {{{
 git push origin master 
 }}}
 
+Then ready to work back on the trunk
+
+{{{
+git checkout trunk
+}}}
+
+If you stashed previously make sure to unstash
+
+{{{
+git stash apply
+}}}
 Good articles
 
 http://code.google.com/p/support/wiki/ExportingToGit

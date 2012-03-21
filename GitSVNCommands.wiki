@@ -98,6 +98,17 @@ git reset --hard HEAD
 }}}
 
 
+To get update from SVN on a particular branch, just check out the branch with local name of the branch to create and remote name of the branch  
+
+{{{
+git checkout -b git-JAIN-SIP-NIO-year-2012 remotes/JAIN-SIP-NIO-year-2012
+}}}
+
+You can get a list of all branches (remote and local) through the followning command
+
+{{{
+git branch -a
+}}}
 
 Good articles
 

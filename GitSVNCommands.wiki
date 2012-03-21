@@ -91,6 +91,14 @@ If you stashed previously make sure to unstash
 {{{
 git stash apply
 }}}
+
+In case you messed up and want to revert to the latest HEAD any uncommitted change
+{{{
+git reset --hard HEAD
+}}}
+
+
+
 Good articles
 
 http://code.google.com/p/support/wiki/ExportingToGit
@@ -98,3 +106,5 @@ http://code.google.com/p/support/wiki/ExportingToGit
 http://viget.com/extend/effectively-using-git-with-subversion
 
 http://blog.emmanuelbernard.com/2010/05/git-how-my-life-has-improved-since-last-month-when-i-used-svn/
+
+http://book.git-scm.com/4_undoing_in_git_-_reset,_checkout_and_revert.html

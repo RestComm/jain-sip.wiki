@@ -104,11 +104,22 @@ To get update from SVN on a particular branch, just check out the branch with lo
 git checkout -b git-JAIN-SIP-NIO-year-2012 remotes/JAIN-SIP-NIO-year-2012
 }}}
 
+To push this branch to the repository
+{{{
+git push origin git-JAIN-SIP-NIO-year-2012
+}}}
+
 You can get a list of all branches (remote and local) through the followning command
 
 {{{
 git branch -a
 }}}
+
+To get regular (non SVN) git updates on a particular branch
+{{{
+git pull origin trunk
+}}}
+
 
 Good articles
 

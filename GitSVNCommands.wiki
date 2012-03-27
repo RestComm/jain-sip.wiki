@@ -133,7 +133,7 @@ git config --global alias.up "pull --rebase"
 and then just use the new alias instead of pull
  
 {{{
-git up upstream master
+git up origin trunk
 }}}
 
 

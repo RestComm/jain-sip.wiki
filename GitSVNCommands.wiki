@@ -97,6 +97,18 @@ In case you messed up and want to revert to the latest HEAD any uncommitted chan
 git reset --hard HEAD
 }}}
 
+Note: You may also want to run
+{{{
+git clean -f 
+}}}
+
+as
+
+{{{
+git reset --hard
+}}}}
+
+will not remove untracked files
 
 To get update from SVN on a particular branch, just check out the branch with local name of the branch to create and remote name of the branch  
 

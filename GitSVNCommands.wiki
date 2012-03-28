@@ -136,6 +136,10 @@ and then just use the new alias instead of pull
 git up origin trunk
 }}}
 
+To create a diff with untracked files not included in the diff you can run 
+{{{
+git diff --ignore-submodules=dirty
+}}}
 
 Good articles
 

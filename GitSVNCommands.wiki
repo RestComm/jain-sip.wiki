@@ -93,11 +93,13 @@ git stash apply
 }}}
 
 In case you messed up and want to revert to the latest HEAD any uncommitted change
+
 {{{
 git reset --hard HEAD
 }}}
 
 Note: You may also want to run
+
 {{{
 git clean -f 
 }}}
@@ -106,7 +108,7 @@ as
 
 {{{
 git reset --hard
-}}}}
+}}}
 
 will not remove untracked files
 
@@ -117,6 +119,7 @@ git checkout -b git-JAIN-SIP-NIO-year-2012 remotes/JAIN-SIP-NIO-year-2012
 }}}
 
 To push this branch to the repository
+
 {{{
 git push origin git-JAIN-SIP-NIO-year-2012
 }}}
@@ -128,6 +131,7 @@ git branch -a
 }}}
 
 To get regular (non SVN) git updates on a particular branch
+
 {{{
 git pull --rebase origin trunk
 }}}
@@ -149,6 +153,7 @@ git up origin trunk
 }}}
 
 To create a diff with untracked files not included in the diff you can run 
+
 {{{
 git diff --ignore-submodules=dirty
 }}}

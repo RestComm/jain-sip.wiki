@@ -1,0 +1,21 @@
+#labels release
+{{{
+cd m2/jain-sip-ri
+
+mvn release:prepare
+
+mvn release:perform
+}}}
+
+This last step will fail because jain sip is not following the maven conventions, the poms are located in m2 repository, so to continue the release do
+
+{{{
+cd target/checkout/m2/jain-sip-ri
+
+mvn deploy -P release-sign-artifacts -Dgpg.passphrase=<mypassphrase> -Dgpg.keyname=<mypubkey>
+}}}
+
+Make sure you have followed the steps here to create your own gpg key
+http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/
+
+Also access for a new user should be requested at https://issues.sonatype.org/browse/OSSRH-3233

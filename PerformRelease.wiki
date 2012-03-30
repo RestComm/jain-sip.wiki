@@ -1,4 +1,6 @@
 #labels release
+=Perform a Stable Release=
+
 {{{
 cd m2/jain-sip-ri
 
@@ -12,7 +14,7 @@ This last step will fail because jain sip is not following the maven conventions
 {{{
 cd target/checkout/m2/jain-sip-ri
 
-mvn deploy -P release-sign-artifacts -Dgpg.passphrase=<mypassphrase> -Dgpg.keyname=<mypubkey>
+mvn deploy -P release-sign-artifacts -Dgpg.passphrase=<mypassphrase>
 }}}
 
 Make sure you have followed the steps here to create your own gpg key
@@ -22,3 +24,17 @@ Also access for a new user should be requested at https://issues.sonatype.org/br
 
 Then go to https://oss.sonatype.org/index.html#welcome and login.
 Click on Staging Repositories on the left hand side of the screen and close your repo then Release it.
+
+Then
+{{{
+cd ../../../..
+mvn release:clean
+}}}
+
+=Perform a Snapshot Release=
+
+{{{
+cd m2/jain-sip-ri
+
+mvn deploy -P release-sign-artifacts -Dgpg.passphrase=<mypassphrase>
+}}}

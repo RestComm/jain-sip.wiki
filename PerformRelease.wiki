@@ -19,3 +19,6 @@ Make sure you have followed the steps here to create your own gpg key
 http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 Also access for a new user should be requested at https://issues.sonatype.org/browse/OSSRH-3233
+
+Then go to https://oss.sonatype.org/index.html#welcome and login.
+Click on Staging Repositories on the left hand side of the screen and close your repo then Release it.

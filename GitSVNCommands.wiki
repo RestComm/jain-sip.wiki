@@ -10,6 +10,11 @@ git status
 git push origin master
 }}}
 
+If the repository doesn't follow the SVN conventions one can do the initial cloning using the following command 
+{{{
+git svn clone -Ttrunk/tools/maven-eclipse-plugin -bbranches/tools/maven-eclipse-plugin -ttags/tools/maven-eclipse-plugin https://mobicents.googlecode.com/svn maven-eclipse-plugin
+}}}
+
 #Updating from and committing back to Subversion
 #Before committing back to Subversion, you will want to update to apply any new changes in the repository to your local Git repo.
 

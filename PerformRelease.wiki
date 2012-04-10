@@ -3,7 +3,7 @@
 
 Make sure you have followed the steps here to create your own gpg key http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/
 
-Also access for a new user should be requested at https://issues.sonatype.org/browse/OSSRH-3233
+Also access for a new user should be requested at https://issues.sonatype.org/browse/OSSRH-3233 or https://issues.sonatype.org/browse/OSSRH-3198
 
 =Perform a Stable Release=
 

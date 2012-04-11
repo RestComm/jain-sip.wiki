@@ -157,6 +157,17 @@ and then just use the new alias instead of pull
 git up origin trunk
 }}}
 
+
+In case you messed up pretty bad your local git svn syncing and it always tries to fast forward and commit a bunch of revisions that have already been committed over and over again. You can delete your current branch locally and remotely and create a new by tracking the remote trunk :
+
+{{{
+git branch -D master
+git push origin :master
+
+git checkout -b git-trunk remotes/trunk
+git push origin git-trunk
+}}}
+
 To create a diff with untracked files not included in the diff you can run 
 
 {{{

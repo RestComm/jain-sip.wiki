@@ -129,6 +129,11 @@ To push this branch to the repository
 git push origin git-JAIN-SIP-NIO-year-2012
 }}}
 
+To resync the repo to see new branches, use the following command
+{{{
+git svn fetch
+}}}
+
 You can get a list of all branches (remote and local) through the followning command
 
 {{{

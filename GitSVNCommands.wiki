@@ -190,6 +190,13 @@ git push origin :refs/tags/12345
 
 That will remove '12345' from the remote repository.
 
+If you remove trunk or a branch that is the upstream and default branch when cloning or checking out through CI jenkins jobs with **. You may have the wrong default branch to modify it and point back to master or another branch use the following 
+
+{{{
+git branch --set-upstream master origin/master
+}}}
+
+
 In case you want to checkout to a branch that was pushed by another member
 
 {{{

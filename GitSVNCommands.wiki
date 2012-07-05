@@ -200,9 +200,9 @@ git branch --set-upstream master origin/master
 In case you want to checkout to a branch that was pushed by another member
 
 {{{
-git pull origin <branch_name>
-
-git checkout -t origin/<branch_name>
+git remote update
+git pull --all
+git checkout -b <branch_name> origin/<branch_name>
 }}}
 
 Good articles

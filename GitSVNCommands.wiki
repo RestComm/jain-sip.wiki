@@ -91,7 +91,7 @@ Then ready to work back on the trunk
 git checkout trunk
 }}}
 
-If you stashed previously make sure to unstash
+If you stashed previously make sure to unstash (more on unstashing at http://git-scm.com/book/en/Git-Tools-Stashing)
 
 {{{
 git stash apply
